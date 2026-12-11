@@ -18,9 +18,10 @@ STEPS
 
 WHATSAPP / SOCIAL PREVIEW
 index.html uses og.jpg (1200 x 630) as the social-sharing thumbnail.
-The image path is deployment-safe, so it works on any Vercel or custom domain.
-After deploying, test the public URL. Social apps may cache old previews;
-add ?v=2 to the link when testing a refreshed card.
+The Open Graph and Twitter image URLs point to:
+  https://dn-savygeorge-ordination.vercel.app/og.jpg
+Social apps may cache old previews; add ?v=2 to the link when testing a
+refreshed card.
 
 TURN ON THE RSVP FORM (after the Google Sheet is ready)
 Search index.html for:  var RSVP_URL=''

@@ -25,9 +25,12 @@ If the public domain changes, update every occurrence of that address
 in the page head, including the canonical, Open Graph and Twitter tags.
 Keep og.jpg next to index.html, publicly accessible without a login.
 After deploying, open the /og.jpg URL and confirm it displays the image.
-To test a fresh preview, try sharing the page URL with ?v=2 appended
-and wait for the preview to load before sending. Existing messages may
-retain their previous previews.
+The image tags also include a version query to request a fresh image
+URL. If og.jpg changes, update that version in all three image tags.
+After deploying, test with a new page query, such as ?v=8, in WhatsApp
+on the phone. Existing messages may retain their previous previews.
+WhatsApp controls the card layout; valid metadata makes a large preview
+eligible but cannot force the image to appear above the text.
 
 TURN ON THE RSVP FORM (after the Google Sheet is ready)
 Search index.html for:  var RSVP_URL=''

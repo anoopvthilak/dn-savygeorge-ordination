@@ -18,14 +18,16 @@ STEPS
 4. Vercel gives you a link like  your-name.vercel.app  - open it on your
    phone and check everything.
 
-FIX THE WHATSAPP PREVIEW (one small edit)
-Open index.html in Notepad (or any text editor) and press Ctrl+F.
-Search for:  YOUR-DOMAIN.vercel.app
-It appears 3 times. Replace each with your real address, for example
-  invite-savy.vercel.app
-(only the address, without https://). Save, and upload again.
-Tip: WhatsApp remembers old previews. Add ?v=2 at the end of the link
-when you test.
+WHATSAPP AND OTHER LINK PREVIEWS
+The preview tags in index.html use this public address:
+  https://dn-savygeorge-ordination.vercel.app/
+If the public domain changes, update every occurrence of that address
+in the page head, including the canonical, Open Graph and Twitter tags.
+Keep og.jpg next to index.html, publicly accessible without a login.
+After deploying, open the /og.jpg URL and confirm it displays the image.
+To test a fresh preview, try sharing the page URL with ?v=2 appended
+and wait for the preview to load before sending. Existing messages may
+retain their previous previews.
 
 TURN ON THE RSVP FORM (after the Google Sheet is ready)
 Search index.html for:  var RSVP_URL=''
